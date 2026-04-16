@@ -34,3 +34,4 @@ transcription-app-v2
     ├── main.ts
     ├── styles.scss
     └── server.ts
+плюсом поидеии для тебя важные файлы ну влпане в которых основаная часть это файлы logic register cabinet и app я их закину ща
